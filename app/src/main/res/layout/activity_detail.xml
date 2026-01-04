@@ -20,7 +20,7 @@
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:fitsSystemWindows="true"
-            app:contentScrim="?attr/colorSurface"
+            app:contentScrim="?attr/colorPrimary"
             app:layout_scrollFlags="scroll|exitUntilCollapsed">
 
             <ImageView
@@ -38,7 +38,8 @@
                 android:layout_width="match_parent"
                 android:layout_height="?attr/actionBarSize"
                 app:layout_collapseMode="pin"
-                app:title="Detail Acara" />
+                app:title="Detail Acara"
+                app:titleTextColor="@android:color/white" />
 
         </com.google.android.material.appbar.CollapsingToolbarLayout>
     </com.google.android.material.appbar.AppBarLayout>
@@ -46,8 +47,8 @@
     <androidx.core.widget.NestedScrollView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
+        android:background="?attr/colorSurface"
         app:layout_behavior="@string/appbar_scrolling_view_behavior">
-
         <androidx.constraintlayout.widget.ConstraintLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -58,6 +59,8 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:textAppearance="@style/TextAppearance.MaterialComponents.Headline5"
+                android:textStyle="bold"
+                android:textColor="?attr/colorOnSurface"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toTopOf="parent"
@@ -71,8 +74,7 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/id_detail_nama_acara"
                 app:srcCompat="@drawable/ic_calendar"
-                app:tint="?android:attr/textColorSecondary" />
-
+                app:tint="?attr/colorPrimary" />
             <TextView
                 android:id="@+id/id_detail_tanggal"
                 android:layout_width="0dp"
@@ -80,6 +82,7 @@
                 android:layout_marginStart="16dp"
                 android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
                 android:textSize="16sp"
+                android:textColor="?attr/colorOnSurface"
                 app:layout_constraintBottom_toBottomOf="@id/icon_calendar"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toEndOf="@id/icon_calendar"
@@ -94,8 +97,7 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/icon_calendar"
                 app:srcCompat="@drawable/ic_location"
-                app:tint="?android:attr/textColorSecondary" />
-
+                app:tint="?attr/colorPrimary" />
             <TextView
                 android:id="@+id/id_detail_lokasi"
                 android:layout_width="0dp"
@@ -103,6 +105,7 @@
                 android:layout_marginStart="16dp"
                 android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
                 android:textSize="16sp"
+                android:textColor="?attr/colorOnSurface"
                 app:layout_constraintBottom_toBottomOf="@id/icon_location"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toEndOf="@id/icon_location"
@@ -117,8 +120,7 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/icon_location"
                 app:srcCompat="@drawable/ic_penyelenggara"
-                app:tint="?android:attr/textColorSecondary" />
-
+                app:tint="?attr/colorPrimary" />
             <TextView
                 android:id="@+id/id_detail_penyelenggara"
                 android:layout_width="0dp"
@@ -126,6 +128,7 @@
                 android:layout_marginStart="16dp"
                 android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
                 android:textSize="16sp"
+                android:textColor="?attr/colorOnSurface"
                 app:layout_constraintBottom_toBottomOf="@id/icon_penyelenggara"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toEndOf="@id/icon_penyelenggara"
@@ -140,6 +143,7 @@
                 android:text="Deskripsi Acara"
                 android:textAppearance="@style/TextAppearance.MaterialComponents.Subtitle1"
                 android:textStyle="bold"
+                android:textColor="?attr/colorOnSurface"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/icon_penyelenggara" />
 
@@ -151,10 +155,11 @@
                 android:lineSpacingMultiplier="1.2"
                 android:paddingBottom="80dp"
                 android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
+                android:textColor="?attr/colorOnSurface"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/label_deskripsi"
-                tools:text="Ini adalah deskripsi panjang tentang acara seminar yang akan diselenggarakan..." />
+                tools:text="Ini adalah deskripsi panjang tentang acara..." />
 
         </androidx.constraintlayout.widget.ConstraintLayout>
 
@@ -167,6 +172,6 @@
         android:layout_gravity="bottom|end"
         android:layout_margin="16dp"
         android:contentDescription="Edit Acara"
+        app:tint="@color/white"
         app:srcCompat="@drawable/ic_edit" />
-
 </androidx.coordinatorlayout.widget.CoordinatorLayout>
